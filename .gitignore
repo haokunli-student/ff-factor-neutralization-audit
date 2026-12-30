@@ -1,0 +1,24 @@
+# Byte-compiled / optimized files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments / IDE
+.venv/
+venv/
+.env
+.DS_Store
+.idea/
+.vscode/
+
+# Data & artifacts (never commit raw market data or large binaries)
+data/
+*.csv
+*.parquet
+*.pkl
+*.joblib
+*.h5
+
+# Local outputs (keep templates, ignore ad-hoc runs)
+reports/metrics.json
+reports/*.png
