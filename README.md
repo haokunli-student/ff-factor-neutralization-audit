@@ -1,5 +1,8 @@
 # FF Factor Neutralization Audit
 
+[![CI](https://github.com/haokunli-student/ff-factor-neutralization-audit/actions/workflows/ci.yml/badge.svg)](https://github.com/haokunli-student/ff-factor-neutralization-audit/actions/workflows/ci.yml)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+
 A reproducible, leakage-audited quantitative research pipeline evaluating **Fama-French 5-Factor (FF5) neutralization** and **volatility targeting** on cross-sectional 12-1 U.S. industry momentum over **51+ years of embargoed rolling out-of-sample (OOS) data** (1975–2026, Ken French Data Library).
 
 ![Rolling OOS Cumulative Wealth, Drawdown & Cost Decay](assets/oos_audit_summary.png)
